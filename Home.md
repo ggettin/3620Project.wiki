@@ -8,4 +8,4 @@ As shown in the image above, we have selected to use five nodes: 3 compute nodes
 
 #### Compute nodes
 
-The compute nodes are all of node type **INSERT NODE TYPE HERE** and are imaged with disk image of **INSERT IMAGE TYPE HERE**.
+The compute nodes are all of node type **C8220** and are imaged with disk image of **Centos 7.SOMETHING**.
