@@ -22,6 +22,6 @@ As shown in the image above, we have selected to use six nodes: 3 compute nodes 
 
 The compute nodes are all of node type C6320 from the Clemson CloudLab site and are imaged with disk image of Centos 7.1.
 use: http://docs.cloudlab.us/hardware.html
-* **252 standard compute nodes each of:** dual intel Xeon E5-2620 Sandy Bridge hex core 2.0 GHz w/32GB of 1333 MHz RAM
+* **5 standard compute nodes each of:** dual Intel E5-2683 v3 14-core CPUs at 2.00 GHz (Haswell) w/256GB ECC Memory
 
-* **2 “fat" nodes each of:** 256 GB RAM and an NVIDIA Tesla C2075 card
+* **1 “fat" nodes each of:**256GB ECC Memory and an NVIDIA Tesla C2075 card
