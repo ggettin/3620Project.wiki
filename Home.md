@@ -12,6 +12,8 @@
 When we originally started, we believed the best type of nodes to use for our compute and head nodes were the C6220 Nodes on the APT Cluster to match the number of processors/cores from cowboy and to stay reasonably close in terms of memory. In addition we wanted to use a C4130 from the Clemson Cluster as our model "fat" node for its 	
 two Tesla K40m GPUs.
 
+Citation: https://hpcc.okstate.edu/learn-about-cowboy#overlay-context=
+
 #### Actual model architecture:
 
 ##### Topology
