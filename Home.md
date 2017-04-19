@@ -1,11 +1,27 @@
 # Project Assignment Part 2 Documentation
 
-## Topology
+### Architecture
+
+#### Cowboy Architecture:
+* **252 standard compute nodes each of:** dual intel Xeon E5-2620 Sandy Bridge hex core 2.0 GHz w/32GB of 1333 MHz RAM
+
+* **2 “fat" nodes each of:** 256 GB RAM and an NVIDIA Tesla C2075 card
+
+#### Targeted model architecture:
+
+When we originally started, we believed the best type of nodes to use for our compute and head nodes were the C6220 Nodes on the APT Cluster to match the number of processors/cores from cowboy and to stay reasonably close in terms of memory. In addition we wanted to use a C4130 from the Clemson Cluster as our model "fat" node for its 	
+two Tesla K40m GPUs.
+
+#### Actual model architecture:
+
+##### Topology
 
 ![An image of the cluster topology we are using](https://github.com/ggettin/3620Project/blob/master/topology.png)
 
 As shown in the image above, we have selected to use six nodes: 3 compute nodes (compute-1, compute-2, compute-3), 1 home directory node (home), 1 fat node (fat), and 1 scratch node (scratch). 
 
-#### Compute nodes
+The compute nodes are all of node type C6320 from the Clemson CloudLab site and are imaged with disk image of Centos 7.1.
 
-The compute nodes are all of node type C6320 and are imaged with disk image of Centos 7.1.
+* **252 standard compute nodes each of:** dual intel Xeon E5-2620 Sandy Bridge hex core 2.0 GHz w/32GB of 1333 MHz RAM
+
+* **2 “fat" nodes each of:** 256 GB RAM and an NVIDIA Tesla C2075 card
