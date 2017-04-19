@@ -24,4 +24,4 @@ The compute nodes are all of node type C6320 from the Clemson CloudLab site and 
 use: http://docs.cloudlab.us/hardware.html
 * **5 standard compute nodes each of:** dual Intel E5-2683 v3 14-core CPUs at 2.00 GHz (Haswell) w/256GB ECC Memory
 
-* **1 “fat" nodes each of:** 256GB ECC Memory
+* **1 “fat" nodes each of:** 256GB ECC Memory, it is a another c6320 node
