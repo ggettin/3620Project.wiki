@@ -45,7 +45,7 @@ scratch.sh’s has a few responsibilities. Its first task is to export a /scratc
 
 #### compute1.sh, compute2.sh, compute3.sh, and fat.sh:
 
-The next setup scripts to be run after scratch.sh are compute1.sh, compute2.sh, compute3.sh, and fat.sh. These scripts install gcc for c and c++ on each respective node. Next, it sets up the directories **/var/nfs/** and **/scratch/** to be used as nfs clients for the head and scratch nodes respectively. It then mounts the nfs directories with their respective IPs (the **head** node for **/home/**, **/opt/**, and **/var/nfs** and the **scratch** node for **/scratch/**). Lastly, it puts the host names of all known hosts (**head**, **compute-1**, **compute-2**, **compute-3**, **fat**, and **scratch**) into the **/etc/hosts/** directory.
+The next setup scripts to be run after scratch.sh are compute1.sh, compute2.sh, compute3.sh, and fat.sh. These scripts install gcc for c and c++ on each respective node. Next, it sets up the directories /var/nfs/ and /scratch/ to be used as nfs clients for the head and scratch nodes respectively. It then mounts the nfs directories with their respective IPs (the head node for /home/, /opt/, and /var/nfs and the scratch node for /scratch/). Lastly, it puts the host names of all known hosts (head, compute-1, compute-2, compute-3, fat, and scratch) into the /etc/hosts/ directory.
 
 #### headsecond.sh:
 
