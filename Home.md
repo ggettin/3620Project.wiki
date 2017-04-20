@@ -53,4 +53,4 @@ The second script to be run from the head node alone is the script, headsecond.s
 
 #### all.sh
 
-Our last script we run is all.sh and it's run from every single node simultaneously. It downloads compressed files for modules, tk8, and then unzips them. From there it edits the file /usr/local/Modules/3.2.10/init/.modulespath by making the modules file point to our /opt/ version of the modules. Next, it changes /etc/profile.d/modules.sh to be compatible with the module files that we setup. Next it downloads and unzips tar files for gmp, mpfr, mpc, gcc, and mpi.
+Our last script we run is all.sh and it's run from every single node simultaneously. It downloads compressed files for modules, tk8, and then unzips them. From there it edits the file /usr/local/Modules/3.2.10/init/.modulespath by making the modules file point to our /opt/ version of the modules. Next, it changes /etc/profile.d/modules.sh to be compatible with the module files that we setup. Next it downloads and unzips tar files for gmp, mpfr, mpc, gcc, and mpi. Lastly, it puts everything from /Project/ourmodulefiles/ into /opt/modulefiles/
