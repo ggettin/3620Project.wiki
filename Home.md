@@ -49,6 +49,6 @@ The next setup scripts to be run after scratch.sh are compute1.sh, compute2.sh, 
 
 #### headsecond.sh:
 
-The second script to be run from the head node alone is the script, headsecond.sh. This initially sets up head to be a client node for the server node scratch
+The second script to be run from the head node alone is the script, headsecond.sh. This initially sets up head to be a client node for the server node, scratch, and simultaneously mounts the scratch node IP to the list of host names. Next, it unzips the gtrace information in the job_events folder and copies it into the asg4 folder. From here it installs gcc and git and then clones the torque repository, unpacks it, then installs it. After this it adds all host names to the /etc/hosts/ directory as well as their respective IPs. From this point the focus changes to setting up torque on each node by using scp, ssh, and sshpass to run commands on all the other nodes and setting them up as torque clients.
 
 #### all.sh
