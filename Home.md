@@ -36,7 +36,13 @@ use: http://docs.cloudlab.us/hardware.html
 Our very first setup script to be run, initiate.sh, is saved on to our Palmetto home directories, and is ran from Palmetto. What initiate.sh does is ssh into each node of our model and clones our git repository, gives permissions for the setup scripts to be ran, and then runs them in the correct order. The scripts that are run on the individual nodes are in the following order can be described as:
 
 #### headfirst.sh:
+
+headfirst.sh is the first script to be run on the head node. It’s primary job is to export the /opt, /home, and /var/nfs directories to be shared by all nodes. It does this by writing the internal IP addresses of all other nodes to it’s /etc/exports file with each directory it will be exporting and the permissions each node has with the given directory.
+
 #### scratch.sh:
+
+scratch.sh’s has a few responsibilities. Its first task is to export a /scratch directory to be shared by all the other nodes. This is done in the same way that headfirst.sh writes the directories it is responsible for to its /etc/exports. Next is to mount the three directories shared by the head node. After doing its jobs for setting up the NFS, it begins preparing to be a torque client node by ensuring its /etc/hosts file matches with the other nodes in the mode.
+
 #### compute1.sh, compute2.sh, compute3.sh, and fat.sh:
 
 The next setup scripts to be run after scratch.sh are compute1.sh, compute2.sh, compute3.sh, and fat.sh. These scripts install gcc for c and c++ on each respective node. Next, it sets up the directories **/var/nfs/** and **/scratch/** to be used as nfs clients for the head and scratch nodes respectively. It then mounts the nfs directories with their respective IPs (the **head** node for **/home/**, **/opt/**, and **/var/nfs** and the **scratch** node for **/scratch/**). Lastly, it puts the host names of all known hosts (**head**, **compute-1**, **compute-2**, **compute-3**, **fat**, and **scratch**) into the **/etc/hosts/** directory.
