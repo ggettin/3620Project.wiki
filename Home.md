@@ -27,3 +27,16 @@ use: http://docs.cloudlab.us/hardware.html
 * **5 standard compute nodes each of:** dual Intel E5-2683 v3 14-core CPUs at 2.00 GHz (Haswell) w/256GB ECC Memory
 
 * **1 “fat" nodes each of:** 256GB ECC Memory, it is a another c6320 node
+
+
+### Scripts:
+
+Our very first setup script to be run, initiate.sh, is saved on to our Palmetto home directories, and is ran from Palmetto. What initiate.sh does is ssh into each node of our model and clones our git repository, gives permissions for the setup scripts to be ran, and then runs them in the correct order. The scripts that are run on the individual nodes can be described as follows:
+
+#### headfirst.sh:
+#### scratch.sh:
+#### compute1.sh:
+#### compute2.sh:
+#### compute3.sh:
+#### fat.sh:
+#### headsecond.sh:
